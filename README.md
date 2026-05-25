@@ -62,3 +62,10 @@ python mongo_redis_demo.py
 
 - As credenciais de conexão não estão hardcoded no repositório. Use variáveis de ambiente para testes locais.
 - Caso queira alterar o banco e coleção MongoDB, ajuste `MONGODB_DB` e `MONGODB_COLLECTION`.
+
+## Arquivos gerados
+
+- `.venv/` - ambiente virtual Python
+- `__pycache__/` - cache de módulos Python
+- `*.pyc` - arquivos compilados Python
+- `.env` - arquivo de configuração do ambiente
